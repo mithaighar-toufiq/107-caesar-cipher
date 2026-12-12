@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#107 Caesar Cipher — Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="24" fill="none" stroke="#7a2e1d" stroke-width="2.5"/><circle cx="27" cy="27" r="16" fill="none" stroke="#b7a678" stroke-width="1.5"/><text x="27" y="24" text-anchor="middle" font-size="13" fill="#7a2e1d" font-family="Georgia" font-weight="bold">A→D</text><text x="27" y="38" text-anchor="middle" font-size="9" fill="#7a6a4a" font-family="Georgia">SPQR</text></svg>
+<div><h1>#107 Caesar Cipher</h1><p>Beginner &middot; TOUSI 152 Projects</p></div></header>
+<main>
+<section class="panel">
+<div class="mode"><button id="mEnc" class="on">Encode</button><button id="mDec">Decode</button></div>
+<label for="input" id="inLabel">Plain text</label>
+<textarea id="input">Meet me at the old bridge at dawn</textarea>
+<div class="shiftRow"><label for="shift" style="margin:0">Shift</label>
+<input type="range" id="shift" min="0" max="25" value="3"><span class="shiftNum" id="shiftNum">3</span></div>
+<div class="alpha" id="alpha"></div>
+<label for="output" style="margin-top:18px" id="outLabel">Cipher text</label>
+<textarea id="output" readonly></textarea>
+<div class="actions"><button id="copy">Copy result</button>
+<button id="useAsInput" class="ghost">Use result as input</button>
+<button id="clear" class="ghost">Clear</button></div>
+<p class="msg" id="msg" role="alert"></p>
+</section>
+<section class="panel"><label>Brute force — all 25 shifts</label>
+<p class="hint" id="freqHint">Frequency hint will appear here.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Shift back</th><th>Decoded text</th><th>English score</th></tr></thead>
+<tbody id="brute"></tbody></table></div>
+<p class="hint">Score counts common English letters (E T A O I N) and common words (the, and, is, to...). The highest-scoring row is highlighted — for real English text it is usually the correct shift. This is exactly why Caesar ciphers are not secure.</p>
+</section></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>

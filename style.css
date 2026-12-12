@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,"Times New Roman",serif;background:#e9e0cb;color:#33291a}
+header{max-width:920px;margin:0 auto;padding:24px 16px 4px;display:flex;gap:16px;align-items:center}
+header svg{width:54px;height:54px}header h1{margin:0;font-size:28px;letter-spacing:.06em;text-transform:uppercase}
+header p{margin:3px 0 0;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7a6a4a}
+main{max-width:920px;margin:0 auto;padding:18px 16px 30px}
+.panel{background:#f7f1de;border:1px solid #cbbd97;border-radius:4px;padding:22px;margin-bottom:18px;box-shadow:0 2px 0 #cbbd97}
+label{display:block;font-family:Arial,sans-serif;font-size:12px;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:#7a2e1d;margin:0 0 8px}
+textarea{width:100%;min-height:92px;padding:13px;font-family:inherit;font-size:18px;background:#fffdf4;border:1.5px solid #cbbd97;border-radius:4px;resize:vertical}
+.mode{display:flex;gap:0;margin-bottom:16px}
+.mode button{flex:1;padding:12px;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;border:1.5px solid #7a2e1d;background:#fffdf4;color:#7a2e1d;cursor:pointer}
+.mode button:first-child{border-radius:4px 0 0 4px}.mode button:last-child{border-radius:0 4px 4px 0}
+.mode button.on{background:#7a2e1d;color:#f7f1de}
+.shiftRow{display:flex;align-items:center;gap:16px;margin:18px 0;flex-wrap:wrap}
+.shiftRow input[type=range]{flex:1;min-width:180px;accent-color:#7a2e1d;height:28px}
+.shiftNum{font-size:34px;font-weight:bold;color:#7a2e1d;min-width:56px;text-align:center}
+.alpha{font-family:"Courier New",monospace;font-size:14px;background:#efe5c8;border:1px dashed #b7a678;border-radius:4px;padding:10px 12px;overflow-x:auto;white-space:nowrap;line-height:1.7}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.actions button{padding:11px 18px;font-family:Arial,sans-serif;font-weight:bold;border-radius:4px;border:1.5px solid #7a2e1d;background:#7a2e1d;color:#fff;cursor:pointer}
+.actions button.ghost{background:transparent;color:#7a2e1d}
+.msg{min-height:20px;font-family:Arial,sans-serif;font-size:14px;color:#7a2e1d;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #ddd0ab;vertical-align:top}
+th{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#7a6a4a}
+tr.best td{background:#f3e3b3;font-weight:bold}
+td.out{font-family:"Courier New",monospace;word-break:break-word}
+.hint{font-family:Arial,sans-serif;font-size:14px;line-height:1.6;color:#5c4f36}
+footer{text-align:center;padding:20px;font-family:Arial,sans-serif;font-size:13px;color:#7a6a4a}
